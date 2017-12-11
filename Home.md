@@ -1,0 +1,7 @@
+	HOS wrapper program called \texttt{Grid2Grid} is developed for the nonlinear wave simulation of numerical solvers. Most of data and functionality is encapsuled as a class to be easily used and maintained. \texttt{Grid2Grid} generates dynamic linked library as an independent package to be called and easily used in other languages. 
+	
+	The post processing of HOS is also possible by using \texttt{Grid2Grid}. Included post processing program is called \texttt{postGrid2Grid}. The usage is explained in Chapter \ref{chap:postGrid2Grid}.
+	
+	\texttt{Grid2Grid} is validated by using the code \texttt{foamStar} based on standard multiphase solver of OpenFOAM and also with an experiment. In the experiment, waves corresponding to 1000 year return period in Gulf of Mexico are generated. The wave elevation is measured at the wave breaking position expected by HOS wave theory and compared with the results of the simulation. Good agreement is shown between the measurement and the numerical solutions and the nonlinear wave phenomenon is observed both in experiment and in simulation. 
+	
+	In this document, the \texttt{Grid2Grid} program architecture, class and module structure, principle class data and functionality are explained to understand the feature of \texttt{Grid2Grid} and to be easily applied to numerical solvers. The interface examples with other programming languages are given as a source code and also in \texttt{Grid2Grid} package. 	

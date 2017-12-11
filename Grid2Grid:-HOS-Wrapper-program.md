@@ -1,4 +1,4 @@
-Any reference to this library should be done to the manual "Grid2Grid : HOS Wrapper Program. YoungMyung Choi, Maite Gouin, Guillaume Ducrozet, Benjamin Bouscasse and Pierre Ferrant"
+Any reference to this library should be done to the manual _"Grid2Grid : HOS Wrapper Program. YoungMyung Choi, Maite Gouin, Guillaume Ducrozet, Benjamin Bouscasse and Pierre Ferrant"_
 	
 A HOS wrapper program called _Grid2Grid _is developed for the nonlinear wave simulation of numerical solvers. Most of data and functionality is encapsuled as a class to be easily used and maintained. _Grid2Grid_ generates dynamic linked library as an independent package to be called and easily used in other languages. 
 	

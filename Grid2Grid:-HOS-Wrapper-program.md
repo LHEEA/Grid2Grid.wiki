@@ -11,17 +11,29 @@ This program is free software: you can redistribute it and/or modify it under th
 The bibtex entry for this wrapper is:
 
 @ARTICLE{2018arXiv180100026C,
+
    author = {{Choi}, Y. and {Gouin}, M. and {Ducrozet}, G. and {Bouscasse}, B. and 
 	{Ferrant}, P.},
+
     title = "{Grid2Grid : HOS Wrapper Program for CFD solvers}",
+
   journal = {ArXiv e-prints},
+
 archivePrefix = "arXiv",
+
    eprint = {1801.00026},
+
  primaryClass = "physics.flu-dyn",
+
  keywords = {Physics - Fluid Dynamics},
+
      year = 2018,
+
     month = dec,
+
    adsurl = {http://adsabs.harvard.edu/abs/2018arXiv180100026C},
+
   adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+
 }
 

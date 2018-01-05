@@ -9,6 +9,7 @@ _Grid2Grid_ is validated using the code _foamStar _based on standard multiphase 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License.
 
 The bibtex entry for this wrapper is:
+
 @ARTICLE{2018arXiv180100026C,
    author = {{Choi}, Y. and {Gouin}, M. and {Ducrozet}, G. and {Bouscasse}, B. and 
 	{Ferrant}, P.},

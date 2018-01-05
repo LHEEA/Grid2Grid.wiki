@@ -10,8 +10,7 @@ This program is free software: you can redistribute it and/or modify it under th
 
 The bibtex entry for this wrapper is:
 
-@ARTICLE{2018arXiv180100026C,
-
+@ARTICLE{2018arXiv180100026C, \\
    author = {{Choi}, Y. and {Gouin}, M. and {Ducrozet}, G. and {Bouscasse}, B. and 
 	{Ferrant}, P.},
 
